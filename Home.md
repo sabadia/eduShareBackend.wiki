@@ -12,5 +12,6 @@ install from here [https://www.mongodb.com/download-center/community](https://ww
 In cmd type `npm install -g nodemon`
 
 ### go to the project directory 
+in cmd type `npm install`
 In cmd type `nodemon index.js`
 now your backend is running on [http://localhost:3000/](http://localhost:3000/)
