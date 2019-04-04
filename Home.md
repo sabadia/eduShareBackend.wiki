@@ -5,7 +5,7 @@ download full project from https://github.com/sabadia/eduShareBackend
 ### install nodejs if not already installed 
 install from here [https://nodejs.org/dist/v10.15.3/node-v10.15.3-x64.msi](https://nodejs.org/dist/v10.15.3/node-v10.15.3-x64.msi)
 
-###install mongoDb if not installed yet 
+### install mongoDb if not installed yet 
 install from here [https://www.mongodb.com/download-center/community](https://www.mongodb.com/download-center/community)
 
 ### install nodemon
